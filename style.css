@@ -1,0 +1,5 @@
+body { font-family: sans-serif; background: #f4f6f8; }
+.container { max-width: 360px; margin: 60px auto; padding: 24px; background: #fff; border-radius: 8px; display: flex; flex-direction: column; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; }
+.show-pass { flex-direction: row; align-items: center; }
+.err { color: #c62828; }
